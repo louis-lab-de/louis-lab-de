@@ -1,16 +1,25 @@
-## Hi there 👋
+# Louis
 
-<!--
-**louis-it-de/louis-it-de** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systemadministration, Netzwerkinfrastruktur und Cybersecurity.
 
-Here are some ideas to get you started:
+## Über mich
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Ich beschäftige mich mit dem Aufbau und der Absicherung von IT-Infrastruktur. 
+Dazu betreibe ich eine eigene virtualisierte Server-Umgebung, in der ich 
+Systemadministration, Netzwerkkonfiguration und Sicherheitstests praktisch 
+umsetze und dokumentiere.
+
+## Woran ich arbeite
+
+Aktuell liegt mein Fokus auf zwei Bereichen: der Entwicklung von Mikrocontroller-
+Projekten auf ESP32-Basis (unter anderem eine eigene Handheld-Spielekonsole sowie 
+ein System zur Anzeige und Auswertung von Daten) sowie dem Auf- und Ausbau eines 
+isolierten Testlabors für Netzwerksicherheit und Penetrationstests.
+
+## Technischer Hintergrund
+
+Proxmox, Kali Linux, Nmap, C++
+
+## Kontakt
+
+Erreichbar über GitHub.
