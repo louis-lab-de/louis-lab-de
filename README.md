@@ -1,25 +1,31 @@
-# Louis
+# Hi, I'm Louis 👋
 
-Systemadministration, Netzwerkinfrastruktur und Cybersecurity.
+I'm interested in technology and enjoy building projects, experimenting with hardware and exploring different areas of IT.
 
-## Über mich
+## Areas of Interest
 
-Ich beschäftige mich mit dem Aufbau und der Absicherung von IT-Infrastruktur. 
-Dazu betreibe ich eine eigene virtualisierte Server-Umgebung, in der ich 
-Systemadministration, Netzwerkkonfiguration und Sicherheitstests praktisch 
-umsetze und dokumentiere.
+- Embedded Systems & Microcontrollers
+- Electronics & Hardware Development
+- Servers, Linux & Homelab
+- Cybersecurity & IT Infrastructure
 
-## Woran ich arbeite
+## Projects
 
-Aktuell liegt mein Fokus auf zwei Bereichen: der Entwicklung von Mikrocontroller-
-Projekten auf ESP32-Basis (unter anderem eine eigene Handheld-Spielekonsole sowie 
-ein System zur Anzeige und Auswertung von Daten) sowie dem Auf- und Ausbau eines 
-isolierten Testlabors für Netzwerksicherheit und Penetrationstests.
+Here I share my personal projects, experiments and technical explorations.
 
-## Technischer Hintergrund
+---
 
-Proxmox, Kali Linux, Nmap, C++
+# Hallo, ich bin Louis 👋
 
-## Kontakt
+Ich interessiere mich für Technik und entwickle gerne eigene Projekte, experimentiere mit Hardware und beschäftige mich mit verschiedenen Bereichen der IT.
 
-Erreichbar über GitHub.
+## Interessengebiete
+
+- Embedded Systems & Mikrocontroller
+- Elektronik & Hardwareentwicklung
+- Server, Linux & Homelab
+- Cybersecurity & IT-Infrastruktur
+
+## Projekte
+
+Hier veröffentliche ich meine eigenen Projekte, Experimente und technischen Entwicklungen.
